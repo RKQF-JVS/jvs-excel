@@ -22,7 +22,7 @@ JVS-Excel 是开源、可二次开发的在线 Web 表格引擎，无需本地�
 - 适配：Chrome、Edge 等主流现代浏览器
 
 ## 🚀 快速体验
-1. 在线演示地址：【填写你的演示地址，例如：https://xxx.bctools.cn】
+1. 在线演示地址：【填写你的演示地址，例如：https://Excel.bctools.cn】
 2. 私有化部署：参考仓库内 `deploy.md` 部署文档
 3. 集成方式：提供组件SDK，支持嵌入 Vue / React 等前端项目
 
