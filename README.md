@@ -78,3 +78,15 @@ npm run dev
 ## 许可证
 
 本项目遵循 MIT 协议。
+技术交流与商务支持
+
+![输入图片说明](public/8.png)
+联系商务
+
+![输入图片说明](public/7.png)
+
+官网：http://www.bctools.cn/
+
+邮箱：13983607003@139.com
+
+微信：ruanjbz
