@@ -80,7 +80,8 @@ npm run dev
 本项目遵循 MIT 协议。
 技术交流与商务支持
 
-![输入图片说明](%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20261208090729_112_98.png)
+<img width="200" height="343" alt="2026年12月15日" src="https://github.com/user-attachments/assets/02146285-636e-44f0-9359-b0dcd79bf1a3" />
+
 
 联系商务
 
